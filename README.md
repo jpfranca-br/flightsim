@@ -1,7 +1,7 @@
 # flightsim
 Flightsim using Mobiflight
 
-[Yoke, Throttle]([url](https://www.saitek.com/uk/prod-bak/yoke.html)), [Rudder]([url](https://www.saitek.com/uk/prod-bak/pedals.html)) - original Saitek
+[Yoke, Throttle]([url](https://www.saitek.com/uk/prod-bak/yoke.html)), [Rudder](https://www.saitek.com/uk/prod-bak/pedals.html) - original Saitek
 
 PLUS
 
