@@ -15,7 +15,7 @@ And then decided to create the other instruments. I used:
 * Fantastic Software by [Mobliflight](https://www.mobiflight.com/) to control it all and interface with FS2020.
 * 3d printed frame attached to the Saitek Yoke - Split into 4 parts for printing - [Left Front](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.5tuqt), [Left Back](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.pONZa), [Right Front](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.Qy23x), [Right Back](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.MNprz) -- check all files at [Printables](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke)
 * 1 x [Arduino Mega 2560 Pro Mini](https://pt.aliexpress.com/item/1005006400071265.html)
-* * 1 x [Prototyping Board](https://shop.mobiflight.com/product/prototyping-board-v2) as the main module
+* 1 x [Prototyping Board](https://shop.mobiflight.com/product/prototyping-board-v2) as the main module
 * 1 x [Multiplexer Breakout Board](https://shop.mobiflight.com/product/multiplexer-breakout-board) to connect all 10 autopilot buttons (and future needs)
 * 2 x [CD74HC4067 Multiplexer IC](https://shop.mobiflight.com/product/multiplexer) soldered into multiplexer board
 * 1 x [2A 5V power supply](https://www.mercadolivre.com.br/fonte-de-alimentacao-5v-2a-bivolt-110220v-estabilizada-p4/up/MLBU3122054525?pdp_filters=item_id:MLB4032393781) connected to the prototyping board (since the LED displays would draw too much current from the USB port)
