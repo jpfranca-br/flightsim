@@ -1,6 +1,8 @@
 # flightsim
 Flightsim using Mobiflight
 
+<img width="1290" height="711" alt="overview" src="https://github.com/user-attachments/assets/314e3ddd-1841-486c-b5c4-a63c9e52a0b0" />
+
 I started with
 
 * [Saitek Yoke + Throttle](https://www.saitek.com/uk/prod-bak/yoke.html)
@@ -23,7 +25,9 @@ And then decided to create the other instruments. I used:
 * 1 x [P4 connector for power supply](https://produto.mercadolivre.com.br/MLB-5138088656)
 * 6 x [8 digit 7 segment LED display modules](https://pt.aliexpress.com/item/1005006236280225.html) (2 for autopilot and 4 for radio)
 
-## Flap
+## Flaps
+
+<img width="851" height="492" alt="right - bottom - flaps" src="https://github.com/user-attachments/assets/3db58682-37e5-4f03-a6f8-d8ea41f237ac" />
 
 ### Electronics
 
@@ -43,8 +47,6 @@ And then decided to create the other instruments. I used:
 * Lots x [M3 x 10 allen and/or philips screws and nuts to fix the frontplates to the frame](https://www.mercadolivre.com.br/kit-parafuso-allen-cilind-c-porca-inox-304-m3-x-10-100/p/MLB40117022)
 * Lots x [M3 insert on the frame holes](https://produto.mercadolivre.com.br/MLB-3320898843-kit-50-inserto-metalico-de-rosca-m3-impressoes-3d-_JM)
 
-<img width="1290" height="711" alt="overview" src="https://github.com/user-attachments/assets/314e3ddd-1841-486c-b5c4-a63c9e52a0b0" />
-<img width="851" height="492" alt="painel 1" src="https://github.com/user-attachments/assets/3db58682-37e5-4f03-a6f8-d8ea41f237ac" />
 <img width="1101" height="715" alt="painel 2" src="https://github.com/user-attachments/assets/ccdf090a-9e5c-444e-818d-5aced6938e39" />
 <img width="1177" height="797" alt="painel 3" src="https://github.com/user-attachments/assets/eb88b988-aecc-4cb9-89b4-76335c598d93" />
 <img width="1112" height="630" alt="painel 4" src="https://github.com/user-attachments/assets/f1d162eb-d78a-4884-9ae8-628905564304" />
