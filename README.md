@@ -14,9 +14,8 @@ And then decided to create the other instruments. I used:
 
 * Fantastic Software by [Mobliflight](https://www.mobiflight.com/) to control it all and interface with FS2020.
 * 3d printed frame attached to the Saitek Yoke - Split into 4 parts for printing - [Left Front](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.5tuqt), [Left Back](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.pONZa), [Right Front](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.Qy23x), [Right Back](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.MNprz)
-check all files at [Printables](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke)
-* 1 x [Arduino Mega 2560 Pro Mini](https://pt.aliexpress.com/item/1005006400071265.html)
-* 1 x [Prototyping Board](https://shop.mobiflight.com/product/prototyping-board-v2) as the main module
+* check all files at [Printables](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke)
+* 1 x [Arduino Mega 2560 Pro Mini](https://pt.aliexpress.com/item/1005006400071265.html)* 1 x [Prototyping Board](https://shop.mobiflight.com/product/prototyping-board-v2) as the main module
 * 1 x [Multiplexer Breakout Board](https://shop.mobiflight.com/product/multiplexer-breakout-board) to connect all 10 autopilot buttons (and future needs)
 * 2 x [CD74HC4067 Multiplexer IC](https://shop.mobiflight.com/product/multiplexer) soldered into multiplexer board
 * 1 x [2A 5V power supply](https://www.mercadolivre.com.br/fonte-de-alimentacao-5v-2a-bivolt-110220v-estabilizada-p4/up/MLBU3122054525?pdp_filters=item_id:MLB4032393781) connected to the prototyping board (since the LED displays would draw too much current from the USB port)
@@ -26,28 +25,33 @@ check all files at [Printables](https://www.printables.com/model/1441278-flight-
 * Lots x [M3 x 10 allen and/or philips screws and nuts to fix the frontplates to the frame](https://www.mercadolivre.com.br/kit-parafuso-allen-cilind-c-porca-inox-304-m3-x-10-100/p/MLB40117022)
 * Lots x [M3 insert on the frame holes](https://produto.mercadolivre.com.br/MLB-3320898843-kit-50-inserto-metalico-de-rosca-m3-impressoes-3d-_JM)
 
+## Radio (Top Left)
+Dual radio inspired on [Saitek Radio Panel](https://www.saitek.com/uk/prod-bak/radio.html)
 
-* 2 x [Dual Encoder Bundle](https://shop.mobiflight.com/product/dual-encoder-bundle) (1 for autopilot altitude and 2 for radios frequency control) *
-* 2 x [Single Encoder Bundle](https://shop.mobiflight.com/product/single-encoder-bundle) (1 for heading and 1 for crs1 / crs2) *
-* 2 x [Square NO Push Buttons (no latch)](https://www.eletroaquila.com.br/chave-push-button-na-quadrada-pbs12b-preta-57-17-018pt) (10 for autopilot and 2 for radio)
-* 3 x [12 position rotary selector switch](https://www.mercadolivre.com.br/chave-seletora-rotativa-12-posicoes-1-polo-de-alta-qualidade/up/MLBU598412146) (2 for radios, locking at 7 positions and 1 for magnetos, locking at 4 positions) **
+<img width="1101" height="715" alt="painel 2" src="https://github.com/user-attachments/assets/ccdf090a-9e5c-444e-818d-5aced6938e39" />
 
-* 4 x [8 digit 7 segment LED display modules](https://pt.aliexpress.com/item/1005006236280225.html) (2 for autopilot and 4 for radio)
+### Electronics
+* 4 x [8 digit 7 segment LED display modules](https://pt.aliexpress.com/item/1005006236280225.html)
+* 2 x [Dual Encoder Bundle](https://shop.mobiflight.com/product/dual-encoder-bundle) 
+* 2 x [Square normally opened Push Buttons (no latch)](https://www.eletroaquila.com.br/chave-push-button-na-quadrada-pbs12b-preta-57-17-018pt)
+* 2 x [12 position rotary selector switch](https://www.mercadolivre.com.br/chave-seletora-rotativa-12-posicoes-1-polo-de-alta-qualidade/up/MLBU598412146) - locked at 7 positions
+* 12 x 1kOhm 1/8W resistors - instead of using lots of digital pins for the outputs of the selector, i put 1kohm resistors between their contacts (6 resistors for each rotary selector), transforming it into a "potentiometer with fixed values" and then reading it with only 1 analog pin on the Arduino
+### 3d Printed
+* 1 x [Faceplate for radio](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke#preview.file.mQWj5)
 
-## Autopilot
+## Autopilot (Top Right)
 
 <img width="1177" height="797" alt="right - top - autopilot" src="https://github.com/user-attachments/assets/eb88b988-aecc-4cb9-89b4-76335c598d93" />
 
 ### Electronics
-* 10 x [Square NO Push Buttons (no latch)](https://www.eletroaquila.com.br/chave-push-button-na-quadrada-pbs12b-preta-57-17-018pt)
+* 10 x [Square normally opened Push Buttons (no latch)](https://www.eletroaquila.com.br/chave-push-button-na-quadrada-pbs12b-preta-57-17-018pt)
 * 1 x [Dual Encoder Bundle](https://shop.mobiflight.com/product/dual-encoder-bundle)
 * 2 x [8 digit 7 segment LED display modules](https://pt.aliexpress.com/item/1005006236280225.html)
 
 ### 3d Printed
-
 * 1 x [Faceplate for autopilot](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.kJzM7)
 
-## Flaps
+## Flaps (Bottom Right)
 
 <img width="1112" height="630" alt="right - bottom - flaps" src="https://github.com/user-attachments/assets/f1d162eb-d78a-4884-9ae8-628905564304" />
 
@@ -62,12 +66,15 @@ check all files at [Printables](https://www.printables.com/model/1441278-flight-
 * 1 x [Faceplate for flap](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.DedG8)
 * 1 x [Flap casing mounted behind the faceplate](https://www.printables.com/model/506564-cessna-172-flaps-panel) (designed by CaptainBobSim, follow his [Youtube channel](https://www.youtube.com/@CaptainBobSim)!)
 
-## Misc
+## Magnetos, Heading, CRS1/CRS2
 
-
-<img width="1101" height="715" alt="painel 2" src="https://github.com/user-attachments/assets/ccdf090a-9e5c-444e-818d-5aced6938e39" />
 <img width="851" height="492" alt="left - bottom - magnetos hdg crs2 crs2" src="https://github.com/user-attachments/assets/3db58682-37e5-4f03-a6f8-d8ea41f237ac" />
 
-* in fact i bought only the board and soldered decoder, JST XH 2.54mm headers and 3d printed the knobs
-** instead of using lots of digital pins for the outputs of the selector, i put 1kohm resistors between their contacts, transforming it in a potentiometer with fixed values and then using only 1 analog pin for each)
+### Electronics
+* 2 x [Single Encoder Bundle](https://shop.mobiflight.com/product/single-encoder-bundle) (1 for heading and 1 for crs1 / crs2)
+* 1 x [Round normally opened Push Button (no latch)]
+* 1 x [12 position rotary selector switch](https://www.mercadolivre.com.br/chave-seletora-rotativa-12-posicoes-1-polo-de-alta-qualidade/up/MLBU598412146) - locked at 4 positions
+* 3 x 1kOhm 1/8W resistors - instead of using lots of digital pins for the outputs of the selector, i put 1kohm resistors between their contacts (3 resistors for each rotary selector), transforming it into a "potentiometer with fixed values" and then reading it with only 1 analog pin on the Arduino
+### 3d Printed
+* 1 x [Faceplate for magnetos](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke#preview.file.sCE0v) 
 
