@@ -27,7 +27,7 @@ And then decided to create the other instruments. I used:
 
 ## Flaps
 
-<img width="851" height="492" alt="right - bottom - flaps" src="https://github.com/user-attachments/assets/3db58682-37e5-4f03-a6f8-d8ea41f237ac" />
+<img width="1112" height="630" alt="right - bottom - flaps" src="https://github.com/user-attachments/assets/f1d162eb-d78a-4884-9ae8-628905564304" />
 
 ### Electronics
 
@@ -49,8 +49,7 @@ And then decided to create the other instruments. I used:
 
 <img width="1101" height="715" alt="painel 2" src="https://github.com/user-attachments/assets/ccdf090a-9e5c-444e-818d-5aced6938e39" />
 <img width="1177" height="797" alt="painel 3" src="https://github.com/user-attachments/assets/eb88b988-aecc-4cb9-89b4-76335c598d93" />
-<img width="1112" height="630" alt="painel 4" src="https://github.com/user-attachments/assets/f1d162eb-d78a-4884-9ae8-628905564304" />
-
+<img width="851" height="492" alt="left - bottom - magnetos hdg crs2 crs2" src="https://github.com/user-attachments/assets/3db58682-37e5-4f03-a6f8-d8ea41f237ac" />
 
 * in fact i bought only the board and soldered decoder, JST XH 2.54mm headers and 3d printed the knobs
 ** instead of using lots of digital pins for the outputs of the selector, i put 1kohm resistors between their contacts, transforming it in a potentiometer with fixed values and then using only 1 analog pin for each)
