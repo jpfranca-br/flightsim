@@ -16,15 +16,29 @@ And then decided to create the other instruments. I used:
 * 2 x [CD74HC4067 Multiplexer IC](https://shop.mobiflight.com/product/multiplexer) soldered into multiplexer board
 * 3 x [Dual Encoder Bundle](https://shop.mobiflight.com/product/dual-encoder-bundle) (1 for autopilot altitude and 2 for radios frequency control) *
 * 2 x [Single Encoder Bundle](https://shop.mobiflight.com/product/single-encoder-bundle) (1 for heading and 1 for crs1 / crs2) *
-* 1 x 10k pot (short axis) for the flap + [100nF capacitor](https://www.eletroaquila.com.br/capacitor-ceramico-disco-100kpfx50v-100-000pf-100nf-100nanofarads-0-1uf-104) between signal and ground as high band filter
+
 * 12 x [Square NO Push Buttons (no latch)](https://www.eletroaquila.com.br/chave-push-button-na-quadrada-pbs12b-preta-57-17-018pt) (10 for autopilot and 2 for radio)
 * 3 x [12 position rotary selector switch](https://www.mercadolivre.com.br/chave-seletora-rotativa-12-posicoes-1-polo-de-alta-qualidade/up/MLBU598412146) (2 for radios, locking at 7 positions and 1 for magnetos, locking at 4 positions) **
 * 1 x [2A 5V power supply](https://www.mercadolivre.com.br/fonte-de-alimentacao-5v-2a-bivolt-110220v-estabilizada-p4/up/MLBU3122054525?pdp_filters=item_id:MLB4032393781) connected to the prototyping board (since the LED displays would draw too much current from the USB port)
 * 1 x [P4 connector for power supply](https://produto.mercadolivre.com.br/MLB-5138088656)
 * 6 x [8 digit 7 segment LED display modules](https://pt.aliexpress.com/item/1005006236280225.html) (2 for autopilot and 4 for radio)
+
+## Flap
+
+### Electronics
+
+* 1 x 10k pot (short axis) for the flap axis
+* 1 x [100nF capacitor](https://www.eletroaquila.com.br/capacitor-ceramico-disco-100kpfx50v-100-000pf-100nf-100nanofarads-0-1uf-104) between signal and ground as high band filter
+* 1 x [SG90 180degrees servo](https://pt.aliexpress.com/item/1005010024696894.html) for flap indicator
+
+### 3d Printed
+
+* 1 x [Faceplate for flap](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.DedG8)
+* 1 x [Flap casing mounted behind the faceplate](https://www.printables.com/model/506564-cessna-172-flaps-panel) (designed by CaptainBobSim, follow his [Youtube channel](https://www.youtube.com/@CaptainBobSim)!)
+
 * Lots x [JST XH female-female cables - reverse side, 20 cm, needs 2p and 3p mainly but also 4p 5p 6p](https://pt.aliexpress.com/item/1005004809377415.html?spm=a2g0o.order_list.order_list_main.34.21ef1802G6rAC7&gatewayAdapt=glo2bra) . Sometimes we have to join 2 of them to form a longer one. I`m not good at crimping.
 * Lots x [JST XH connector - see cables comment](https://pt.aliexpress.com/item/1005007080333485.html)
-* Lots x [M3 x 10 allen screws to fix the frontplates to the frame](https://www.mercadolivre.com.br/kit-parafuso-allen-cilind-c-porca-inox-304-m3-x-10-100/p/MLB40117022)
+* Lots x [M3 x 10 allen and/or philips screws and nuts to fix the frontplates to the frame](https://www.mercadolivre.com.br/kit-parafuso-allen-cilind-c-porca-inox-304-m3-x-10-100/p/MLB40117022)
 * Lots x [M3 insert on the frame holes](https://produto.mercadolivre.com.br/MLB-3320898843-kit-50-inserto-metalico-de-rosca-m3-impressoes-3d-_JM)
 
 <img width="1290" height="711" alt="overview" src="https://github.com/user-attachments/assets/314e3ddd-1841-486c-b5c4-a63c9e52a0b0" />
