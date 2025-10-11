@@ -13,7 +13,7 @@ And then decided to create the other instruments. I used:
 ## Main / Control
 
 * Fantastic Software by [Mobliflight](https://www.mobiflight.com/) to control it all and interface with FS2020.
-* 3d printed frame attached to the Saitek Yoke -[Left Front](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.5tuqt), [Left Back](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.pONZa), [Right Front](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.Qy23x), [Right Back](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.MNprz)
+* 3d printed frame attached to the Saitek Yoke - Split into 4 parts for printing - [Left Front](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.5tuqt), [Left Back](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.pONZa), [Right Front](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.Qy23x), [Right Back](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.MNprz)
 check all files at [Printables](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke)
 * 1 x [Arduino Mega 2560 Pro Mini](https://pt.aliexpress.com/item/1005006400071265.html)
 * 1 x [Prototyping Board](https://shop.mobiflight.com/product/prototyping-board-v2) as the main module
