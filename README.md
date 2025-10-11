@@ -16,14 +16,25 @@ And then decided to create the other instruments. I used:
 * 1 x [Prototyping Board](https://shop.mobiflight.com/product/prototyping-board-v2) as the main module
 * 1 x [Multiplexer Breakout Board](https://shop.mobiflight.com/product/multiplexer-breakout-board) to connect all 10 autopilot buttons (and future needs)
 * 2 x [CD74HC4067 Multiplexer IC](https://shop.mobiflight.com/product/multiplexer) soldered into multiplexer board
-* 3 x [Dual Encoder Bundle](https://shop.mobiflight.com/product/dual-encoder-bundle) (1 for autopilot altitude and 2 for radios frequency control) *
+* 2 x [Dual Encoder Bundle](https://shop.mobiflight.com/product/dual-encoder-bundle) (1 for autopilot altitude and 2 for radios frequency control) *
 * 2 x [Single Encoder Bundle](https://shop.mobiflight.com/product/single-encoder-bundle) (1 for heading and 1 for crs1 / crs2) *
-
-* 12 x [Square NO Push Buttons (no latch)](https://www.eletroaquila.com.br/chave-push-button-na-quadrada-pbs12b-preta-57-17-018pt) (10 for autopilot and 2 for radio)
+* 2 x [Square NO Push Buttons (no latch)](https://www.eletroaquila.com.br/chave-push-button-na-quadrada-pbs12b-preta-57-17-018pt) (10 for autopilot and 2 for radio)
 * 3 x [12 position rotary selector switch](https://www.mercadolivre.com.br/chave-seletora-rotativa-12-posicoes-1-polo-de-alta-qualidade/up/MLBU598412146) (2 for radios, locking at 7 positions and 1 for magnetos, locking at 4 positions) **
 * 1 x [2A 5V power supply](https://www.mercadolivre.com.br/fonte-de-alimentacao-5v-2a-bivolt-110220v-estabilizada-p4/up/MLBU3122054525?pdp_filters=item_id:MLB4032393781) connected to the prototyping board (since the LED displays would draw too much current from the USB port)
 * 1 x [P4 connector for power supply](https://produto.mercadolivre.com.br/MLB-5138088656)
-* 6 x [8 digit 7 segment LED display modules](https://pt.aliexpress.com/item/1005006236280225.html) (2 for autopilot and 4 for radio)
+* 4 x [8 digit 7 segment LED display modules](https://pt.aliexpress.com/item/1005006236280225.html) (2 for autopilot and 4 for radio)
+
+## Autopilot
+<img width="1177" height="797" alt="right - top - autopilot" src="https://github.com/user-attachments/assets/eb88b988-aecc-4cb9-89b4-76335c598d93" />
+
+### Electronics
+* 10 x [Square NO Push Buttons (no latch)](https://www.eletroaquila.com.br/chave-push-button-na-quadrada-pbs12b-preta-57-17-018pt)
+* 1 x [Dual Encoder Bundle](https://shop.mobiflight.com/product/dual-encoder-bundle)
+* 2 x [8 digit 7 segment LED display modules](https://pt.aliexpress.com/item/1005006236280225.html)
+
+## 3d Printed
+
+1 x [Faceplatae for autopilot](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.kJzM7)
 
 ## Flaps
 
@@ -48,7 +59,6 @@ And then decided to create the other instruments. I used:
 * Lots x [M3 insert on the frame holes](https://produto.mercadolivre.com.br/MLB-3320898843-kit-50-inserto-metalico-de-rosca-m3-impressoes-3d-_JM)
 
 <img width="1101" height="715" alt="painel 2" src="https://github.com/user-attachments/assets/ccdf090a-9e5c-444e-818d-5aced6938e39" />
-<img width="1177" height="797" alt="painel 3" src="https://github.com/user-attachments/assets/eb88b988-aecc-4cb9-89b4-76335c598d93" />
 <img width="851" height="492" alt="left - bottom - magnetos hdg crs2 crs2" src="https://github.com/user-attachments/assets/3db58682-37e5-4f03-a6f8-d8ea41f237ac" />
 
 * in fact i bought only the board and soldered decoder, JST XH 2.54mm headers and 3d printed the knobs
