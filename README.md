@@ -2,9 +2,8 @@
 Flightsim using Mobiflight
 
 <img width="1290" height="711" alt="overview" src="https://github.com/user-attachments/assets/314e3ddd-1841-486c-b5c4-a63c9e52a0b0" />
-![WhatsApp Image 2025-10-10 at 23 44 25_d3665be1](https://github.com/user-attachments/assets/1b3b4ec2-23fa-42b7-a414-5470120be660)
-
-![WhatsApp Image 2025-10-10 at 23 44 26_74e45aec](https://github.com/user-attachments/assets/d884cafe-818c-4bee-b898-5516c0b36a82)
+<img src="https://github.com/user-attachments/assets/1b3b4ec2-23fa-42b7-a414-5470120be660" />
+<img src="https://github.com/user-attachments/assets/d884cafe-818c-4bee-b898-5516c0b36a82" />
 
 
 I started with
