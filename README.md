@@ -19,7 +19,7 @@ Fantastic Software by [Mobliflight](https://www.mobiflight.com/) to control it a
 
 1 x [Multiplexer Breakout Board](https://shop.mobiflight.com/product/multiplexer-breakout-board) to connect all 10 autopilot buttons (and future needs) 
 
-2 x [HC4067 Multiplexer IC](https://shop.mobiflight.com/product/multiplexer)
+2 x [CD74HC4067 Multiplexer IC](https://shop.mobiflight.com/product/multiplexer) soldered into multiplexer board
 
 3 x [Dual Encoder Bundle](https://shop.mobiflight.com/product/dual-encoder-bundle) (1 for autopilot altitude and 2 for radios frequency control)
 
