@@ -9,7 +9,7 @@ I started with
 And then decided to create the other instruments. I used:
 
 * Fantastic Software by [Mobliflight](https://www.mobiflight.com/) to control it all and interface with FS2020.
-* 3d printed instruments attached to the Saitek Yoke - check files at [Printables](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke).
+* 3d printed instruments attached to the Saitek Yoke - check files at [Printables](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke)... I used almost 3Kg of filament this month. :-) 
 * 1 x [Arduino Mega 2560 Pro Mini](https://pt.aliexpress.com/item/1005006400071265.html)
 * 1 x [Prototyping Board](https://shop.mobiflight.com/product/prototyping-board-v2) as the main module
 * 1 x [Multiplexer Breakout Board](https://shop.mobiflight.com/product/multiplexer-breakout-board) to connect all 10 autopilot buttons (and future needs)
