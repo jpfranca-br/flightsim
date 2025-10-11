@@ -25,6 +25,7 @@ And then decided to create the other instruments. I used:
 * 4 x [8 digit 7 segment LED display modules](https://pt.aliexpress.com/item/1005006236280225.html) (2 for autopilot and 4 for radio)
 
 ## Autopilot
+
 <img width="1177" height="797" alt="right - top - autopilot" src="https://github.com/user-attachments/assets/eb88b988-aecc-4cb9-89b4-76335c598d93" />
 
 ### Electronics
@@ -34,7 +35,7 @@ And then decided to create the other instruments. I used:
 
 ## 3d Printed
 
-1 x [Faceplatae for autopilot](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.kJzM7)
+* 1 x [Faceplatae for autopilot](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.kJzM7)
 
 ## Flaps
 
