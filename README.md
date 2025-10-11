@@ -36,7 +36,9 @@ And then decided to create the other instruments. I used:
 * 1 x [Faceplate for flap](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.DedG8)
 * 1 x [Flap casing mounted behind the faceplate](https://www.printables.com/model/506564-cessna-172-flaps-panel) (designed by CaptainBobSim, follow his [Youtube channel](https://www.youtube.com/@CaptainBobSim)!)
 
-* Lots x [JST XH female-female cables - reverse side, 20 cm, needs 2p and 3p mainly but also 4p 5p 6p](https://pt.aliexpress.com/item/1005004809377415.html?spm=a2g0o.order_list.order_list_main.34.21ef1802G6rAC7&gatewayAdapt=glo2bra) . Sometimes we have to join 2 of them to form a longer one. I`m not good at crimping.
+## Misc
+
+* Lots x [JST XH female-female cables - reverse side, 20 cm, needs 2p and 3p mainly but also 4p 5p 6p](https://pt.aliexpress.com/item/1005004809377415.html) . Sometimes we have to join 2 of them to form a longer one. I`m not good at crimping.
 * Lots x [JST XH connector - see cables comment](https://pt.aliexpress.com/item/1005007080333485.html)
 * Lots x [M3 x 10 allen and/or philips screws and nuts to fix the frontplates to the frame](https://www.mercadolivre.com.br/kit-parafuso-allen-cilind-c-porca-inox-304-m3-x-10-100/p/MLB40117022)
 * Lots x [M3 insert on the frame holes](https://produto.mercadolivre.com.br/MLB-3320898843-kit-50-inserto-metalico-de-rosca-m3-impressoes-3d-_JM)
