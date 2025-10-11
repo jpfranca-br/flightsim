@@ -33,9 +33,9 @@ And then decided to create the other instruments. I used:
 * 1 x [Dual Encoder Bundle](https://shop.mobiflight.com/product/dual-encoder-bundle)
 * 2 x [8 digit 7 segment LED display modules](https://pt.aliexpress.com/item/1005006236280225.html)
 
-## 3d Printed
+### 3d Printed
 
-* 1 x [Faceplatae for autopilot](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.kJzM7)
+* 1 x [Faceplate for autopilot](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke/files#preview.file.kJzM7)
 
 ## Flaps
 
