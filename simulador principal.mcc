@@ -1,0 +1,1596 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<MobiflightConnector>
+  <outputs>
+    <config guid="7de7b037-6349-4af3-8056-3614afb1b82a">
+      <active>true</active>
+      <description>Flaps Indicator</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:FLAPS HANDLE PERCENT,Percent Over 100)" UUID="46bc1d50-ec0e-4337-9648-4a617d690728" />
+        <test type="Float" value="20" />
+        <modifiers />
+        <display type="-" serial="-" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="bc63fa6d-570b-4bbe-a386-afa33f81dbe8">
+      <active>true</active>
+      <description>MOVE = RIGHT PANEL - FLAPS INDICATOR</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:TRAILING EDGE FLAPS RIGHT PERCENT,Percent Over 100)" UUID="b5c15f97-086f-48bc-b465-5a0649fc457d" />
+        <test type="Float" value="50" />
+        <modifiers>
+          <transformation active="True" expression="$ * 100" />
+        </modifiers>
+        <display type="Servo" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" servoAddress="Servo 1" servoMin="0" servoMax="100" servoMaxRotationPercent="25" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7">
+      <active>true</active>
+      <description>CALCULATED - Radio1 Selector</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="Variable" varType="number" varName="Radio1SelectorInput" varExpression="$" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <interpolation active="True">
+            <value x="0" y="0" />
+            <value x="170" y="1" />
+            <value x="340" y="2" />
+            <value x="510" y="3" />
+            <value x="680" y="4" />
+            <value x="850" y="5" />
+            <value x="1023" y="6" />
+          </interpolation>
+        </modifiers>
+        <display type="-" serial="-" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="3174993d-4de8-41c3-989f-71bda3f9d9f7">
+      <active>true</active>
+      <description>CALCULATED - Radio2 Selector</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="Variable" varType="number" varName="Radio2SelectorInput" varExpression="$" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <interpolation active="True">
+            <value x="0" y="0" />
+            <value x="170" y="1" />
+            <value x="340" y="2" />
+            <value x="510" y="3" />
+            <value x="680" y="4" />
+            <value x="850" y="5" />
+            <value x="1023" y="6" />
+          </interpolation>
+        </modifiers>
+        <display type="-" serial="-" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="2074cfaa-b5b6-47a3-a7c8-7593f5245b06">
+      <active>true</active>
+      <description>CALCULATED - RADIO 1 - ADF Cursor Position</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="Variable" varType="number" varName="RADIO1_ADF_CURSOR_POSITION" varExpression="$" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <comparison active="True" value="3" operand="&gt;" ifValue="0" elseValue="$" />
+          <comparison active="True" value="0" operand="&lt;" ifValue="4" elseValue="$" />
+        </modifiers>
+        <display type="-" serial="-" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="7a3b2e7d-9b1f-41ba-8724-dec3a594c196">
+      <active>true</active>
+      <description>CALCULATED - RADIO 1 - XPNDER Cursor Position</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="Variable" varType="number" varName="RADIO1_XPNDER_CURSOR_POSITION" varExpression="$" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <comparison active="True" value="4" operand="&gt;" ifValue="0" elseValue="$" />
+          <comparison active="True" value="0" operand="&lt;" ifValue="4" elseValue="$" />
+        </modifiers>
+        <display type="-" serial="-" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="dba86f29-f45e-45fd-8c9c-d9d4c7028340">
+      <active>true</active>
+      <description>CALCULATED - RADIO 1 - XPNDER Mode</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="Variable" varType="number" varName="RADIO1_XPNDER_MODE_CHANGE" varExpression="$" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <comparison active="True" value="4" operand="&gt;" ifValue="0" elseValue="$" />
+          <comparison active="True" value="0" operand="&lt;" ifValue="4" elseValue="$" />
+        </modifiers>
+        <display type="-" serial="-" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="7633c1ed-1c5f-40d7-8d40-4c4595c83f14">
+      <active>true</active>
+      <description>DME ACTIVE</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:NAV HAS DME:1,Bool)" UUID="4b8fb048-1db7-44ad-8b5e-d1bdb95edccb" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="-" serial="-" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions>
+          <precondition type="config" active="false" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="5" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="feb7f9a6-f37f-4729-bc21-40fea5a7f1f2">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL0 - LED1 - COM1 ACT FREQ</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:COM ACTIVE FREQUENCY:1,KHz)" UUID="b5a95362-411e-422d-9e6e-598b8b0bdcdf" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Round($*1,0)" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="1" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="0,1,2,3,4,5,6,7" ledDecimalPoints="3" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="c7607be2-be51-4193-840e-948782a7faa8">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL0 - LED2 - COM1 STDBY FREQ</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:COM STANDBY FREQUENCY:1,KHz)" UUID="0c6afa60-4a6e-405d-91a5-1d7ba95bfe11" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Round($*1,0)" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="0,1,2,3,4,5,6,7" ledDecimalPoints="3" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="978c733c-9f68-46a3-a8a1-54d140484468">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL1 - LED1 - COM2 ACT FREQ</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:COM ACTIVE FREQUENCY:2,KHz)" UUID="b5a95362-411e-422d-9e6e-598b8b0bdcdf" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Round($*1,0)" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="1" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="0,1,2,3,4,5,6,7" ledDecimalPoints="3" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="1" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="46974b4a-7c3c-4710-9186-a6060655e5c4">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL1 - LED2 - COM2 STDBY FREQ</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:COM STANDBY FREQUENCY:2,KHz)" UUID="0c6afa60-4a6e-405d-91a5-1d7ba95bfe11" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Round($*1,0)" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="0,1,2,3,4,5,6,7" ledDecimalPoints="3" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="1" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="9ad1d14e-1c55-42e4-bb90-df54479cec96">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL2 - LED1 - NAV1 ACT FREQ</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:NAV ACTIVE FREQUENCY:1,MHz)" UUID="37a19dbf-bfc5-4193-ac3e-591772069e42" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Round($*100,0)" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="1" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="0,1,2,3,4,5" ledDecimalPoints="2" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="2" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="cfe94033-6ac1-4334-97d6-49fe1c8d6dff">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL2 - LED1 - NAV1 TEXT</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="Variable" varType="number" varName="Radio1SelectorInput" varExpression="$" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <comparison active="True" value="0" operand="=" ifValue="n1" elseValue="n1" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="1" ledModuleSize="8" ledPadding="False" ledPaddingChar=" " ledDigits="6,7" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="2" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="83b56d6f-0c07-4212-9c66-bac5bcf4c505">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL2 - LED2 - NAV1 STDBY FREQ</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:NAV STANDBY FREQUENCY:1,MHz)" UUID="73a2f48d-d613-4b7b-b30d-8065bc150f98" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Round($*100,0)" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="0,1,2,3,4,5,6,7" ledDecimalPoints="2" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="2" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="d90d4d97-1858-464a-94ef-66099e876998">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL3 - LED1 - NAV2 ACT FREQ</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:NAV ACTIVE FREQUENCY:2,MHz)" UUID="37a19dbf-bfc5-4193-ac3e-591772069e42" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Round($*100,0)" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="1" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="0,1,2,3,4,5" ledDecimalPoints="2" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="3" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="41e3357c-433b-465a-8e1f-924c26681db2">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL3 - LED1 - NAV3 TEXT</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="Variable" varType="number" varName="Radio1SelectorInput" varExpression="$" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <comparison active="True" value="0" operand="=" ifValue="n2" elseValue="n2" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="1" ledModuleSize="8" ledPadding="False" ledPaddingChar=" " ledDigits="6,7" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="3" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="3d050901-4b1e-4044-abb6-5e69096cea28">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL3 - LED2 - NAV2 STDBY FREQ</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:NAV STANDBY FREQUENCY:2,MHz)" UUID="73a2f48d-d613-4b7b-b30d-8065bc150f98" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Round($*100,0)" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="0,1,2,3,4,5,6,7" ledDecimalPoints="2" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="3" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="cb66b470-cc6c-4b17-9b31-034509ee4bc8">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL4 - LED1 - ADF ACT FREQ</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:ADF ACTIVE FREQUENCY:1,KHz)" UUID="2e699250-5034-4b3b-9f4d-a24c6a441ba2" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="1" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="0,1,2,3" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="4" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="11004d73-d57e-44a3-97cd-10a0988e5d95">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL4 - LED1 - ADF TEXT</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:ADF ACTIVE FREQUENCY:1,KHz)" UUID="2e699250-5034-4b3b-9f4d-a24c6a441ba2" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <comparison active="True" value="0" operand="=" ifValue="'AdF'" elseValue="'AdF'" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="1" ledModuleSize="8" ledPadding="False" ledPaddingChar=" " ledDigits="4,5,6,7" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="4" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="b7880244-7aac-4e80-9070-99211b8d9939">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL4 - LED2 - ADF SET MODE ACTIVE</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="Variable" varType="number" varName="RADIO1_ADF_CURSOR_POSITION" varExpression="$" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <comparison active="True" value="3" operand="!=" ifValue="SEt" elseValue=" " />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="False" ledPaddingChar=" " ledDigits="4,5,6,7" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="4" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="b6c043b4-94fb-4994-9933-b807d6f8d47e">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL4 - LED2 - ADF DIGIT 100 - SOLID</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:ADF STANDBY FREQUENCY:1,KHz)" UUID="1734cf8b-af1b-4f74-94e8-f18513c7dd88" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Truncate($/100)" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="2,3" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="4" logic="and" />
+          <precondition type="config" active="true" ref="2074cfaa-b5b6-47a3-a7c8-7593f5245b06" operand="!=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="ae5e8335-bce4-4d32-9b90-fb374a1abee5">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL4 - LED2 - ADF DIGIT 100 - BLINK</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:ADF STANDBY FREQUENCY:1,KHz)" UUID="1734cf8b-af1b-4f74-94e8-f18513c7dd88" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Truncate($/100)" />
+          <blink active="True" blinkValue="__" onOffSequence="500,500" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="2,3" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="4" logic="and" />
+          <precondition type="config" active="true" ref="2074cfaa-b5b6-47a3-a7c8-7593f5245b06" operand="=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="d904944b-a1f1-49b5-a27d-242ffcc91ea5">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL4 - LED2 - ADF DIGIT 10 - SOLID</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:ADF STANDBY FREQUENCY:1,KHz)" UUID="1734cf8b-af1b-4f74-94e8-f18513c7dd88" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Truncate($/10)%10" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="False" ledPaddingChar=" " ledDigits="1" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="4" logic="and" />
+          <precondition type="config" active="true" ref="2074cfaa-b5b6-47a3-a7c8-7593f5245b06" operand="!=" value="1" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="2859da82-c433-46a2-a157-3c84b92174e5">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL4 - LED2 - ADF DIGIT 10 - BLINK</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:ADF STANDBY FREQUENCY:1,KHz)" UUID="1734cf8b-af1b-4f74-94e8-f18513c7dd88" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Truncate($/10)%10" />
+          <blink active="True" blinkValue="_" onOffSequence="500,500" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="False" ledPaddingChar=" " ledDigits="1" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="4" logic="and" />
+          <precondition type="config" active="true" ref="2074cfaa-b5b6-47a3-a7c8-7593f5245b06" operand="=" value="1" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="e9a512bd-f168-465a-8cfd-8b086d1f39c3">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL4 - LED2 - ADF DIGIT 1 - SOLID</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:ADF STANDBY FREQUENCY:1,KHz)" UUID="1734cf8b-af1b-4f74-94e8-f18513c7dd88" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="$%10" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="False" ledPaddingChar=" " ledDigits="0" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="4" logic="and" />
+          <precondition type="config" active="true" ref="2074cfaa-b5b6-47a3-a7c8-7593f5245b06" operand="!=" value="2" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="5223cafb-96d1-4935-8cb8-8c973d41bb82">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL4 - LED2 - ADF DIGIT 1 - BLINK</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:ADF STANDBY FREQUENCY:1,KHz)" UUID="1734cf8b-af1b-4f74-94e8-f18513c7dd88" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="$%10" />
+          <blink active="True" blinkValue="_" onOffSequence="500,500" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="False" ledPaddingChar=" " ledDigits="0" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="4" logic="and" />
+          <precondition type="config" active="true" ref="2074cfaa-b5b6-47a3-a7c8-7593f5245b06" operand="=" value="2" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="e85165f2-6bbe-4b34-a9f4-8d1b068bd16f">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL5 - LED1 - DME SPEED</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:NAV DMESPEED:1,Knots)" UUID="c4e33180-5afe-49c5-9f96-fb9e391278f7" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Round($*10,0)" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="1" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="0,1,2,3,4" ledDecimalPoints="1" />
+        <preconditions>
+          <precondition type="config" active="true" ref="7633c1ed-1c5f-40d7-8d40-4c4595c83f14" operand="=" value="1" logic="and" />
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="5" logic="and" />
+        </preconditions>
+        <configrefs>
+          <configref active="True" ref="7633c1ed-1c5f-40d7-8d40-4c4595c83f14" placeholder="#" testvalue="1" />
+        </configrefs>
+      </settings>
+    </config>
+    <config guid="eda7b8d3-d48b-4d12-a4cd-6cd43538f464">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL5 - LED1 - DME SPEED SYMBOL</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="LVAR" Value="" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <comparison active="True" value="0" operand="=" ifValue="'spd'" elseValue="'spd'" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="1" ledModuleSize="8" ledPadding="False" ledPaddingChar=" " ledDigits="4,5,6,7" />
+        <preconditions>
+          <precondition type="config" active="true" ref="7633c1ed-1c5f-40d7-8d40-4c4595c83f14" operand="=" value="1" logic="and" />
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="5" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="4b4a498d-4053-4e10-80c8-49360015b1b1">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL5 - LED2 - DME DISTANCE</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:NAV DME:1,Nautical miles)" UUID="29a5199a-298d-45d9-bd7f-bc64c4603443" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Round($*10,0)" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="0,1,2,3,4" ledDecimalPoints="1" />
+        <preconditions>
+          <precondition type="config" active="true" ref="7633c1ed-1c5f-40d7-8d40-4c4595c83f14" operand="=" value="1" logic="and" />
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="5" logic="and" />
+        </preconditions>
+        <configrefs>
+          <configref active="True" ref="7633c1ed-1c5f-40d7-8d40-4c4595c83f14" placeholder="#" testvalue="1" />
+        </configrefs>
+      </settings>
+    </config>
+    <config guid="38a71c23-87ad-4f45-ac92-5425c61e26f8">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL5 - LED2 - DME DISTANCE SYMBOL</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="LVAR" Value="" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <comparison active="True" value="0" operand="=" ifValue="'dis'" elseValue="'dis'" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="False" ledPaddingChar="0" ledDigits="5,6,7" />
+        <preconditions>
+          <precondition type="config" active="true" ref="7633c1ed-1c5f-40d7-8d40-4c4595c83f14" operand="=" value="1" logic="and" />
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="5" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="834efbc6-a0c9-4adf-a546-63f31497731b">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL5 - LED1 - DME NOT ACTIVE</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="LVAR" Value="" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <comparison active="True" value="0" operand="=" ifValue="'spd OFF'" elseValue="'spd OFF'" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="1" ledModuleSize="8" ledPadding="False" ledPaddingChar=" " ledDigits="0,1,2,3,4,5,6,7" />
+        <preconditions>
+          <precondition type="config" active="true" ref="7633c1ed-1c5f-40d7-8d40-4c4595c83f14" operand="=" value="0" logic="and" />
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="5" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="057dd50b-f61c-41ec-9e3d-8e278ba5888f">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL5 - LED2 - DME NOT ACTIVE</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="LVAR" Value="" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <comparison active="True" value="0" operand="=" ifValue="'dis OFF'" elseValue="'dis OFF'" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="False" ledPaddingChar=" " ledDigits="0,1,2,3,4,5,6,7" />
+        <preconditions>
+          <precondition type="config" active="true" ref="7633c1ed-1c5f-40d7-8d40-4c4595c83f14" operand="=" value="0" logic="and" />
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="5" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="03472a51-529c-4114-b2cb-3be7981a7a54">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL6 - LED1 - XPNDR TEXT</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:TRANSPONDER STATE:1,Enum)" UUID="7d54c6ef-2128-4df8-acf6-a5303fe54a8e" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <comparison active="True" value="0" operand="=" ifValue="trA OFF" elseValue="" />
+          <comparison active="True" value="1" operand="=" ifValue="trA SbY" elseValue="" />
+          <comparison active="True" value="2" operand="=" ifValue="trA TST" elseValue="" />
+          <comparison active="True" value="3" operand="=" ifValue="trA On" elseValue="" />
+          <comparison active="True" value="4" operand="=" ifValue="trA ALT" elseValue="" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="1" ledModuleSize="8" ledPadding="False" ledPaddingChar=" " ledDigits="0,1,2,3,4,5,6,7" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="6" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="87acd78f-cec1-4a77-96b8-7d0a4e326446">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL6 - LED2 - XPNDR SET MODE ACTIVE</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="Variable" varType="number" varName="RADIO1_XPNDER_CURSOR_POSITION" varExpression="$" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <comparison active="True" value="4" operand="!=" ifValue="SEt" elseValue=" " />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="False" ledPaddingChar=" " ledDigits="4,5,6,7" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="6" logic="and" />
+          <precondition type="config" active="false" ref="7a3b2e7d-9b1f-41ba-8724-dec3a594c196" operand="!=" value="4" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="55ebf5e3-e427-4321-8879-3f8d62f20b37">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL6 - LED2 - XPNDR ID DIGIT 1000 - SOLID</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:TRANSPONDER CODE:1,number)" UUID="db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Truncate($/1000)" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="3" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="6" logic="and" />
+          <precondition type="config" active="true" ref="7a3b2e7d-9b1f-41ba-8724-dec3a594c196" operand="!=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="6b9ea64e-d765-4f44-bc0c-0f14ab4372eb">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL6 - LED2 - XPNDR ID DIGIT 1000 - BLINK</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:TRANSPONDER CODE:1,number)" UUID="db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Truncate($/1000)" />
+          <blink active="True" blinkValue="_" onOffSequence="500,500" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="3" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="6" logic="and" />
+          <precondition type="config" active="true" ref="7a3b2e7d-9b1f-41ba-8724-dec3a594c196" operand="=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="da0e6f20-3817-49d4-835d-8edd150f5bac">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL6 - LED2 - XPNDR ID DIGIT 100 - SOLID</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:TRANSPONDER CODE:1,number)" UUID="db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Truncate($/100)%10" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="False" ledPaddingChar="0" ledDigits="2" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="6" logic="and" />
+          <precondition type="config" active="true" ref="7a3b2e7d-9b1f-41ba-8724-dec3a594c196" operand="!=" value="1" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="6ed579f5-347b-442f-b69a-add06b56c89d">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL6 - LED2 - XPNDR ID DIGIT 100 - BLINK</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:TRANSPONDER CODE:1,number)" UUID="db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Truncate($/100)%10" />
+          <blink active="True" blinkValue="_" onOffSequence="500,500" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="False" ledPaddingChar="0" ledDigits="2" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="6" logic="and" />
+          <precondition type="config" active="true" ref="7a3b2e7d-9b1f-41ba-8724-dec3a594c196" operand="=" value="1" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="0f1a6035-168e-422e-a6fa-72ed0850742c">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL6 - LED2 - XPNDR ID DIGIT 10 - SOLID</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:TRANSPONDER CODE:1,number)" UUID="db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Truncate($/10)%10" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="False" ledPaddingChar="0" ledDigits="1" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="6" logic="and" />
+          <precondition type="config" active="true" ref="7a3b2e7d-9b1f-41ba-8724-dec3a594c196" operand="!=" value="2" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="165fb6cf-097b-477a-82f2-7eb5329d7bb5">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL6 - LED2 - XPNDR ID DIGIT 10 - BLINK</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:TRANSPONDER CODE:1,number)" UUID="db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Truncate($/10)%10" />
+          <blink active="True" blinkValue="_" onOffSequence="500,500" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="False" ledPaddingChar="0" ledDigits="1" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="6" logic="and" />
+          <precondition type="config" active="true" ref="7a3b2e7d-9b1f-41ba-8724-dec3a594c196" operand="=" value="2" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="39d1b7c8-a152-4455-9c37-4caa96e2a854">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL6 - LED2 - XPNDR ID DIGIT 1 - SOLID</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:TRANSPONDER CODE:1,number)" UUID="db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="$%10" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="False" ledPaddingChar="0" ledDigits="0" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="6" logic="and" />
+          <precondition type="config" active="true" ref="7a3b2e7d-9b1f-41ba-8724-dec3a594c196" operand="!=" value="3" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="9f998f90-65fa-4331-97d6-d58d52465efa">
+      <active>true</active>
+      <description>DRAW - RADIO1 - SEL6 - LED2 - XPNDR ID DIGIT 1 - BLINK</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:TRANSPONDER CODE:1,number)" UUID="db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="$%10" />
+          <blink active="True" blinkValue="_" onOffSequence="500,500" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="False" ledPaddingChar="0" ledDigits="0" />
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="6" logic="and" />
+          <precondition type="config" active="true" ref="7a3b2e7d-9b1f-41ba-8724-dec3a594c196" operand="=" value="3" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="e66bfc4f-2abd-4779-806d-3fe2ae8c82d3">
+      <active>true</active>
+      <description>AUTOPILOT - MASTER ENGAGED</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:AUTOPILOT MASTER,Bool)" UUID="59411677-275b-4f69-82d2-eb93c20db76c" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="-" serial="-" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="c70d537c-d43c-4598-a353-4e45b4150707">
+      <active>true</active>
+      <description>AUTOPILOT - HDG ENGAGED</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:AUTOPILOT HEADING LOCK,Bool)" UUID="4eb2a124-0af9-45c5-a665-00b94bc0c207" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="-" serial="-" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="58874cab-8f77-4c14-b6ae-e410c0b1a130">
+      <active>true</active>
+      <description>AUTOPILOT - NAV ENGAGED</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:AUTOPILOT NAV1 LOCK,Bool)" UUID="4224fc05-b6e9-44d4-9468-c546a05a99c4" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="-" serial="-" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="e649fdfd-84f7-4292-a887-ff29084345af">
+      <active>true</active>
+      <description>AUTOPILOT - APR ENGAGED</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:AUTOPILOT APPROACH HOLD,Bool)" UUID="d7187230-2fd2-41a7-b22e-55e3e8a0ec12" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="-" serial="-" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="85193635-b232-4db5-b603-6fc86c7c1c77">
+      <active>true</active>
+      <description>AUTOPILOT - REV ENGAGED</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:AUTOPILOT BACKCOURSE HOLD,Bool)" UUID="3b51d4d9-6c42-4bd1-8158-5358178a9d83" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="-" serial="-" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="cbb728b5-7d92-4768-8f4f-aa017b12f749">
+      <active>true</active>
+      <description>AUTOPILOT - VS</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:AUTOPILOT VERTICAL HOLD,Bool)" UUID="3c5c84e5-a499-4a07-8d0c-f812004f60fe" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="-" serial="-" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="d333de7e-71d2-4892-becd-e9632c784089">
+      <active>true</active>
+      <description>AUTOPILOT - ALT ENGAGED</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:AUTOPILOT ALTITUDE LOCK,Bool)" UUID="09df7de7-01e4-43ac-8015-9573385d8acb" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="-" serial="-" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="26948e3e-5424-45e0-ad69-831c15bcc4c8">
+      <active>false</active>
+      <description>DRAW - AUTOPILOT - ALTITUDE</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:AUTOPILOT ALTITUDE LOCK VAR:1,Feet)" UUID="7ac4737f-b97d-4bbb-af35-7067a5f1c1aa" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="1" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="0,1,2,3,4" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="e27d0d91-1d0d-4b8e-b024-bee2bebbdd5a">
+      <active>false</active>
+      <description>DRAW - AUTOPILOT - ALT VS MODE</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="LVAR" Value="" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="a == 1 ? 'ALt' : (v == 1 ? 'us ' : '')" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="1" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="5,6,7" />
+        <preconditions />
+        <configrefs>
+          <configref active="True" ref="d333de7e-71d2-4892-becd-e9632c784089" placeholder="a" testvalue="1" />
+          <configref active="True" ref="cbb728b5-7d92-4768-8f4f-aa017b12f749" placeholder="v" testvalue="1" />
+        </configrefs>
+      </settings>
+    </config>
+    <config guid="961c905b-60cc-4db9-acd0-cb2a6ab370e3">
+      <active>false</active>
+      <description>DRAW - AUTOPILOT - NAV APR REV MODE</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="LVAR" Value="" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="! == 1 ? 'nau' : (^ == 1 ? 'reu' : (# == 1 ? 'apr' : ''))" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="1,2,3" />
+        <preconditions />
+        <configrefs>
+          <configref active="True" ref="58874cab-8f77-4c14-b6ae-e410c0b1a130" placeholder="!" testvalue="1" />
+          <configref active="True" ref="e649fdfd-84f7-4292-a887-ff29084345af" placeholder="#" testvalue="1" />
+          <configref active="True" ref="85193635-b232-4db5-b603-6fc86c7c1c77" placeholder="^" testvalue="1" />
+        </configrefs>
+      </settings>
+    </config>
+    <config guid="b22b965b-8ac9-4d31-b114-2c4fd0a2507a">
+      <active>false</active>
+      <description>DRAW - AUTOPILOT - HDG ROL MODE</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="LVAR" Value="" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="(^ == 0 &amp;&amp; # == 0 &amp;&amp; ! == 0) ? (z == 0 ? 'rol' : (z == 1 ? 'hdg' : '')) : ''" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="5,6,7" />
+        <preconditions>
+          <precondition type="config" active="true" ref="e66bfc4f-2abd-4779-806d-3fe2ae8c82d3" operand="=" value="1" logic="and" />
+        </preconditions>
+        <configrefs>
+          <configref active="True" ref="58874cab-8f77-4c14-b6ae-e410c0b1a130" placeholder="!" testvalue="1" />
+          <configref active="True" ref="e649fdfd-84f7-4292-a887-ff29084345af" placeholder="#" testvalue="1" />
+          <configref active="True" ref="85193635-b232-4db5-b603-6fc86c7c1c77" placeholder="^" testvalue="1" />
+          <configref active="True" ref="c70d537c-d43c-4598-a353-4e45b4150707" placeholder="z" testvalue="1" />
+        </configrefs>
+      </settings>
+    </config>
+    <config guid="c1d73178-1b63-4e26-85a4-8df9c5b5189d">
+      <active>false</active>
+      <description>DRAW - CLEAR AUTOPILOT</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="LVAR" Value="" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <comparison active="True" value="0" operand="=" ifValue="''" elseValue="''" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="1" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="5,6,7" />
+        <preconditions>
+          <precondition type="config" active="true" ref="e66bfc4f-2abd-4779-806d-3fe2ae8c82d3" operand="=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="93016eb9-b0dd-4d4d-b416-12aee8372c01">
+      <active>false</active>
+      <description>DRAW - CLEAR AUTOPILOT 2</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="LVAR" Value="" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <comparison active="True" value="0" operand="=" ifValue="''" elseValue="''" />
+        </modifiers>
+        <display type="Display Module" serial="ProtoBoard-v2/ SN-143-0D4" trigger="normal" ledAddress="7-Segment" ledConnector="2" ledModuleSize="8" ledPadding="True" ledPaddingChar=" " ledDigits="0,1,2,3,4,5,6,7" />
+        <preconditions>
+          <precondition type="config" active="true" ref="e66bfc4f-2abd-4779-806d-3fe2ae8c82d3" operand="=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+  </outputs>
+  <inputs>
+    <config guid="9e18c261-3575-4216-8313-874e1aa7be48">
+      <active>true</active>
+      <description>RIGHT PANEL - FLAPS AXIS</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="POT 1" type="AnalogInput" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <analog>
+          <onChange type="MSFS2020CustomInputAction" command="@ 780 - 126.023 * 0 max 16383 min (&gt;K:FLAPS_CONTINUOUS_SET)" presetId="010d810b-18df-4e8a-9611-8b7aeffdf363" />
+        </analog>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="0463e998-913f-4bde-984a-e452d538cba5">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="POT 2" type="AnalogInput" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <analog>
+          <onChange type="VariableInputAction" varType="number" varName="Radio1SelectorInput" varExpression="@" />
+        </analog>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="3661ebd7-93eb-429a-aada-e07bccb3e114">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 0 - COM1 - FREQ SWAP</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Button 3" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="(&gt;K:COM1_RADIO_SWAP)" presetId="584f3009-7de6-4d76-8814-3a4e61aaeb08" />
+        </button>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="3a2b6b6d-f3e4-4314-a841-3665ae215a6d">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 0 - COM1 - FREQ FINE</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 5 - SW 1" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:COM_RADIO_FRACT_DEC)" presetId="04725cc3-7346-4f5d-ad89-c1ffaaa6e978" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:COM_RADIO_FRACT_INC)" presetId="6b78a3e2-e3dc-411b-bb2d-224b011a2644" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="9447c48e-6256-4483-ac89-f972f2ffa2bc">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 0 - COM1 - FREQ ROUGH</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 6 - SW 2" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:COM_RADIO_WHOLE_DEC)" presetId="ec154767-41ce-4a2f-865b-3e6fe7c90c89" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:COM_RADIO_WHOLE_INC)" presetId="e1a79c8b-2e4a-49b2-9284-d1cf0adc5707" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="036bb8cd-de28-4fe0-b2c3-063bca8c4243">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 1 - COM1 - FREQ SWAP</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Button 3" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="(&gt;K:COM2_RADIO_SWAP)" presetId="b4d05ce0-0005-427a-b698-45c28cde0a18" />
+        </button>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="1" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="99b30633-4826-4be2-b841-b95f2d7608f0">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 1 - COM2 - FREQ FINE</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 5 - SW 1" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:COM2_RADIO_FRACT_DEC)" presetId="de76b2e3-c555-499f-a2fd-f3c5d3461c68" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:COM2_RADIO_FRACT_INC)" presetId="0f6c89b5-398e-4d88-9332-f2c855d7690b" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="1" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="907d0f5c-d435-43a7-a1fc-5cf5b7d6bedc">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 1 - COM2 - FREQ ROUGH</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 6 - SW 2" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:COM2_RADIO_WHOLE_DEC)" presetId="9e748e8d-2ee3-47fc-9253-dac2452f8cbe" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:COM2_RADIO_WHOLE_INC)" presetId="d749b8a9-7fdd-4f7d-91b4-3b0eeac53ced" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="1" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="3e03d22d-aa84-4d7d-b1ca-e6a2a7a51676">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 2 - NAV1 - FREQ SWAP</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Button 3" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="(&gt;K:NAV1_RADIO_SWAP)" presetId="72e5dd2a-4e9d-4d61-940a-e523202f8dd0" />
+        </button>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="2" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="34f57f4c-06f4-4ca4-b875-f5ba70bdeec5">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 2 - NAV1 - FREQ FINE</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 5 - SW 1" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:NAV1_RADIO_FRACT_DEC)" presetId="f92f319c-75e2-471e-845a-764540c65040" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:NAV1_RADIO_FRACT_INC)" presetId="91d424e5-4d6a-48a0-a435-153331c604b3" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="2" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="92133e1a-6c97-4d61-94c6-fa47c78485a4">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 2 - NAV1 - FREQ ROUGH</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 6 - SW 2" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:NAV1_RADIO_WHOLE_DEC)" presetId="bcb45f55-c67a-44b9-a951-096e450ccec7" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:NAV1_RADIO_WHOLE_INC)" presetId="1ae481bc-bea6-4f58-a683-01c9d0c38e32" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="2" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="4d607bb5-7fe1-4232-8a39-c353e347f908">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 3 - NAV2 - FREQ SWAP</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Button 3" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="(&gt;K:NAV2_RADIO_SWAP)" presetId="63711aad-e826-4be2-8ee6-b8af7ba92dd8" />
+        </button>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="3" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="c7ee96ae-b942-4b7e-baee-fb1e49dfbc7b">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 3 - NAV2 - FREQ FINE</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 5 - SW 1" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:NAV2_RADIO_FRACT_DEC)" presetId="c9709caa-0465-4079-9291-703f5adb7451" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:NAV2_RADIO_FRACT_INC)" presetId="64b2ce51-c983-4ae8-8145-4a74c2fbf038" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="3" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="cecc0873-52d2-4126-a62b-94d270ccccc0">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 3 - NAV2 - FREQ ROUGH</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 6 - SW 2" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:NAV2_RADIO_WHOLE_DEC)" presetId="f777e5bf-89b0-4964-ab23-c11870a37d6e" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:NAV2_RADIO_WHOLE_INC)" presetId="ae7a3671-788b-48c9-b6d9-de10b2a624c7" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="3" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="7f5f846b-3265-4fae-ad13-05a8ea7259e2">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 4 - ADF - CURSOR</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 6 - SW 2" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="VariableInputAction" varType="number" varName="RADIO1_ADF_CURSOR_POSITION" varExpression="#-1" />
+          <onLeftFast />
+          <onRight type="VariableInputAction" varType="number" varName="RADIO1_ADF_CURSOR_POSITION" varExpression="#+1" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="4" logic="and" />
+        </preconditions>
+        <configrefs>
+          <configref active="True" ref="2074cfaa-b5b6-47a3-a7c8-7593f5245b06" placeholder="#" testvalue="1" />
+        </configrefs>
+      </settings>
+    </config>
+    <config guid="77870afb-0838-4248-ba6e-f1e14fb569f5">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 4 - ADF - FREQ SWAP</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Button 3" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="(&gt;K:ADF1_RADIO_SWAP)" presetId="5fed3c64-a7d6-4838-b95d-64f42a481d91" />
+          <onHold holdDelay="350" repeatDelay="0" type="VariableInputAction" varType="number" varName="ADF" varExpression="if($=0,1,0)" />
+        </button>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="4" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="749f8805-6b23-4ba1-9ea3-8ac8890de6f7">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 4 - ADF - SET CURSOR TO 3 AFTER FREQ SWAP</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Button 3" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="VariableInputAction" varType="number" varName="RADIO1_ADF_CURSOR_POSITION" varExpression="3" />
+        </button>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="4" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="336f56d3-2349-4404-be07-7cb5571841e9">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 4 - ADF - NUMBER 100</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 5 - SW 1" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:ADF_100_DEC)" presetId="823422fb-6b3a-4b07-a115-82135ad542d6" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:ADF_100_INC)" presetId="b83b3328-afd6-4c8a-9eec-a9d74729bb3d" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="4" logic="and" />
+          <precondition type="config" active="true" ref="2074cfaa-b5b6-47a3-a7c8-7593f5245b06" operand="=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="c5560735-c09c-43d6-b6de-53222c2a7485">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 4 - ADF - NUMBER 10</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 5 - SW 1" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:ADF_10_DEC)" presetId="0e4cf0c2-4d10-4f03-83b6-139870954f43" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:ADF_10_INC)" presetId="8625bd32-b821-4d2b-a5d6-ce7650464819" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="4" logic="and" />
+          <precondition type="config" active="true" ref="2074cfaa-b5b6-47a3-a7c8-7593f5245b06" operand="=" value="1" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="d29d5693-670e-43a0-bb4d-e08c65e9dee8">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 4 - ADF - NUMBER 1</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 5 - SW 1" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:ADF_1_DEC)" presetId="66b19233-6b58-4c08-9b35-c62f45e9c4b7" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:ADF_1_INC)" presetId="427ce722-902a-4264-b25c-2b96621281cb" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="4" logic="and" />
+          <precondition type="config" active="true" ref="2074cfaa-b5b6-47a3-a7c8-7593f5245b06" operand="=" value="2" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="589f5ff7-4940-4a06-b9bf-91040785c309">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 6 - XPNDER - CURSOR</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 6 - SW 2" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="VariableInputAction" varType="number" varName="RADIO1_XPNDER_CURSOR_POSITION" varExpression="#-1" />
+          <onLeftFast />
+          <onRight type="VariableInputAction" varType="number" varName="RADIO1_XPNDER_CURSOR_POSITION" varExpression="#+1" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="6" logic="and" />
+        </preconditions>
+        <configrefs>
+          <configref active="True" ref="7a3b2e7d-9b1f-41ba-8724-dec3a594c196" placeholder="#" testvalue="1" />
+        </configrefs>
+      </settings>
+    </config>
+    <config guid="bad63ba9-8f49-4730-bd8c-300c7e89f412">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 6 - XPNDER - MODE</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Button 3" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="VariableInputAction" varType="number" varName="RADIO1_XPNDER_MODE_CHANGE" varExpression="#+1" />
+        </button>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="6" logic="and" />
+        </preconditions>
+        <configrefs>
+          <configref active="True" ref="dba86f29-f45e-45fd-8c9c-d9d4c7028340" placeholder="#" testvalue="1" />
+        </configrefs>
+      </settings>
+    </config>
+    <config guid="614b7691-7ffd-4772-bc8d-ce94a93e63a2">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 6 - XPNDER - SET CURSOR TO 4 AFTER SETTING MODE</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Button 3" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="VariableInputAction" varType="number" varName="RADIO1_XPNDER_CURSOR_POSITION" varExpression="4" />
+        </button>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="6" logic="and" />
+        </preconditions>
+        <configrefs>
+          <configref active="True" ref="dba86f29-f45e-45fd-8c9c-d9d4c7028340" placeholder="#" testvalue="1" />
+        </configrefs>
+      </settings>
+    </config>
+    <config guid="33b519e9-f831-4f3c-916e-ab7d119326a3">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 6 - XPNDER - NUMBER 1000</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 5 - SW 1" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:XPNDR_1000_DEC)" presetId="231098f4-3bd6-4b8b-8c98-005bba9dccc1" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:XPNDR_1000_INC)" presetId="7dc3e8c0-3078-4bc3-bc13-69eca712de52" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="6" logic="and" />
+          <precondition type="config" active="true" ref="7a3b2e7d-9b1f-41ba-8724-dec3a594c196" operand="=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="bf7c8e7c-8e19-4b48-ac73-72d03b112d5c">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 6 - XPNDER - NUMBER 100</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 5 - SW 1" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:XPNDR_100_DEC)" presetId="978c1cf0-8dbc-4d07-aacf-640aca78bde9" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:XPNDR_100_INC)" presetId="6cc8e06e-748e-4b01-ad8e-2807a899e58c" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="6" logic="and" />
+          <precondition type="config" active="true" ref="7a3b2e7d-9b1f-41ba-8724-dec3a594c196" operand="=" value="1" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="b690f498-d1e4-4332-9ecf-5c8192641c53">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 6 - XPNDER - NUMBER 10</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 5 - SW 1" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:XPNDR_10_DEC)" presetId="4bd8d51a-8bce-43e0-8de3-8510ef4af071" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:XPNDR_10_INC)" presetId="7fece887-9baa-4c89-b29a-2e8f9b14684d" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="6" logic="and" />
+          <precondition type="config" active="true" ref="7a3b2e7d-9b1f-41ba-8724-dec3a594c196" operand="=" value="2" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="696d7b3b-9756-4295-a14a-998cbe865224">
+      <active>true</active>
+      <description>RADIO1 - SELECTOR 6 - XPNDER - NUMBER 1</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 5 - SW 1" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:XPNDR_1_DEC)" presetId="03d314e6-bc23-4a44-b2d5-6ac922f3f6c1" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:XPNDR_1_INC)" presetId="be08f72f-7e9f-4d8e-bfd9-19cd926596c1" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="config" active="true" ref="1d4eaffd-60e1-4768-b0ff-ca3e8dbda0a7" operand="=" value="6" logic="and" />
+          <precondition type="config" active="true" ref="7a3b2e7d-9b1f-41ba-8724-dec3a594c196" operand="=" value="3" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="7ccb6e40-81e8-4757-9aa4-71ae3094e2fe">
+      <active>true</active>
+      <description>RADIO2 - SELECTOR</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="POT 3" type="AnalogInput" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <analog>
+          <onChange type="VariableInputAction" varType="number" varName="Radio2SelectorInput" varExpression="@" />
+        </analog>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="7b7eb8d4-d057-4292-8e90-1b834a59217a">
+      <active>true</active>
+      <description>AUTOPILOT - BUTTON 1 - ENGAGE</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Multiplexer 1-1" type="InputMultiplexer" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <inputMultiplexer DataPin="0">
+          <onPress type="MSFS2020CustomInputAction" command="(&gt;K:AP_MASTER)" presetId="b17146c8-2db3-4239-b797-e7bc11d557da" />
+        </inputMultiplexer>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="57f68046-74d6-4e6a-97da-761619db67fb">
+      <active>true</active>
+      <description>AUTOPILOT - BUTTON 2 - HDG</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Multiplexer 1-1" type="InputMultiplexer" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <inputMultiplexer DataPin="1">
+          <onPress type="MSFS2020CustomInputAction" command="(&gt;K:AP_HDG_HOLD)" presetId="1e879ccb-96c9-401e-b447-940c7380a410" />
+        </inputMultiplexer>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="9ddbe531-6df3-4c09-af06-cdbcf5c48597">
+      <active>true</active>
+      <description>AUTOPILOT - BUTTON 3 - NAV</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Multiplexer 1-1" type="InputMultiplexer" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <inputMultiplexer DataPin="2">
+          <onPress type="MSFS2020CustomInputAction" command="(&gt;K:AP_NAV1_HOLD)" presetId="83a61eaf-5315-445b-bc1e-bc76135cca76" />
+        </inputMultiplexer>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="abda3e81-c1b2-494c-b114-bfe7cdd21069">
+      <active>true</active>
+      <description>AUTOPILOT - BUTTON 4 - APR</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Multiplexer 1-1" type="InputMultiplexer" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <inputMultiplexer DataPin="3">
+          <onPress type="MSFS2020CustomInputAction" command="(&gt;K:AP_APR_HOLD)" presetId="de7fab05-76c5-4fc1-a86a-e32a31c5aff3" />
+        </inputMultiplexer>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="6d17be1d-2261-4d36-9b01-3c956c1e60d2">
+      <active>true</active>
+      <description>AUTOPILOT - BUTTON 5 - REV</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Multiplexer 1-1" type="InputMultiplexer" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <inputMultiplexer DataPin="4">
+          <onPress type="MSFS2020CustomInputAction" command="(&gt;K:AP_BC_HOLD)" presetId="6e29a887-cb7e-423b-b17a-ea7d0c9004e4" />
+        </inputMultiplexer>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="5ce15b26-5476-4682-8df1-04dedaf2f8a3">
+      <active>true</active>
+      <description>AUTOPILOT - BUTTON 6 - ALT ON</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Multiplexer 1-1" type="InputMultiplexer" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <inputMultiplexer DataPin="5">
+          <onPress type="MSFS2020CustomInputAction" command="(&gt;K:AP_ALT_HOLD_OFF)" presetId="cffe0d81-92ac-448b-a6da-098bba9348f9" />
+        </inputMultiplexer>
+        <preconditions>
+          <precondition type="config" active="true" ref="d333de7e-71d2-4892-becd-e9632c784089" operand="=" value="1" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="4448784a-21be-4cab-b19e-16b8577dcd19">
+      <active>true</active>
+      <description>AUTOPILOT - BUTTON 6 - ALT ON</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Multiplexer 1-1" type="InputMultiplexer" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <inputMultiplexer DataPin="5">
+          <onPress type="MSFS2020CustomInputAction" command="(&gt;K:AP_ALT_HOLD_ON)" presetId="9b1cb40e-aa91-4769-a391-ddae51e7e2a5" />
+        </inputMultiplexer>
+        <preconditions>
+          <precondition type="config" active="true" ref="d333de7e-71d2-4892-becd-e9632c784089" operand="=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="08c2ae77-dcbc-42aa-8948-0cb7ffaf08e5">
+      <active>true</active>
+      <description>AUTOPILOT - BUTTON 7 - ALT VS DECREASE</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Multiplexer 1-1" type="InputMultiplexer" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <inputMultiplexer DataPin="6">
+          <onPress type="MSFS2020CustomInputAction" command="(A:AUTOPILOT VERTICAL HOLD, Bool) if{ (&gt;K:AP_VS_VAR_DEC) (&gt;H:AP_UP) } (A:AUTOPILOT FLIGHT LEVEL CHANGE, Bool) if{ (&gt;K:AP_SPD_VAR_INC) } (A:AUTOPILOT PITCH HOLD, Bool) if{ (&gt;K:AP_PITCH_REF_INC_DN) }" presetId="538fd136-68cc-462f-8021-89a7de5062d4" />
+        </inputMultiplexer>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="6a29dcf5-3a33-4e16-9a1e-198390fe5dbb">
+      <active>true</active>
+      <description>AUTOPILOT - BUTTON 8 - ALT VS INCREASE</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Multiplexer 1-1" type="InputMultiplexer" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <inputMultiplexer DataPin="7">
+          <onPress type="MSFS2020CustomInputAction" command="(&gt;K:AP_VS_VAR_INC)" presetId="49533c9c-bcb5-42f6-9c23-353a4a89e53b" />
+        </inputMultiplexer>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="c63a399b-7d95-4396-a586-5abbd5006889">
+      <active>true</active>
+      <description>AUTOPILOT - BUTTON 9 - ARM</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Multiplexer 1-1" type="InputMultiplexer" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <inputMultiplexer DataPin="8">
+          <onPress type="MSFS2020CustomInputAction" command="(&gt;K:AP_ALT_VAR_INC)" presetId="6b70bc27-97bf-499e-ba49-3d63984aa593" />
+        </inputMultiplexer>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="d3570a07-bccc-489a-a0d0-bcd557caa573">
+      <active>true</active>
+      <description>AUTOPILOT - BUTTON 10 - BARO</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Multiplexer 1-1" type="InputMultiplexer" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <inputMultiplexer DataPin="9">
+          <onPress type="MSFS2020CustomInputAction" command="1013.25 16 *  (&gt;K:2:KOHLSMAN_SET) l0 (&gt;L:INSTRUMENT_Altimeter_1)" presetId="0067f8cd-6b73-41e2-a0db-a1e15053795a" />
+        </inputMultiplexer>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="a8d2fc2c-6887-49b5-af0a-e142395cec99">
+      <active>true</active>
+      <description>AUTOPILOT - ALTITUDE ROUGH</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 4 - SW 5" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command=" (A:AUTOPILOT ALTITUDE LOCK VAR, feet) 1000 - (&gt;K:AP_ALT_VAR_SET_ENGLISH) (&gt;H:AP_KNOB_Up)" presetId="7f5c33b5-7347-4a93-b03a-04b9f49761aa" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command=" (A:AUTOPILOT ALTITUDE LOCK VAR, feet) 1000 + (&gt;K:AP_ALT_VAR_SET_ENGLISH) (&gt;H:AP_KNOB_Up)" presetId="6c3a4bf7-2c59-47c1-9e81-a38bd1f29916" />
+          <onRightFast />
+        </encoder>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="f83a30db-5b00-4dd0-978f-4b510c068954">
+      <active>true</active>
+      <description>AUTOPILOT - ALTITUDE FINE</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 1" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command=" (A:AUTOPILOT ALTITUDE LOCK VAR, feet) 100 - (&gt;K:AP_ALT_VAR_SET_ENGLISH) (&gt;H:AP_KNOB_Up)" presetId="d03873bb-2f72-4d88-ba00-d338c5627c89" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command=" (A:AUTOPILOT ALTITUDE LOCK VAR, feet) 100 + (&gt;K:AP_ALT_VAR_SET_ENGLISH) (&gt;H:AP_KNOB_Up)" presetId="3f7f4649-3ab8-47a7-9e4f-46ebce300400" />
+          <onRightFast />
+        </encoder>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="5d993e29-4769-49f9-83ce-f95ec6549911">
+      <active>true</active>
+      <description>AUTOPILOT - ALTITUDE SYNC</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 1 Push" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="(A:INDICATED ALTITUDE, feet) (&gt;K:AP_ALT_VAR_SET_ENGLISH) (&gt;H:AP_KNOB)" presetId="873e1e15-beba-450b-a151-c0aec12445bf" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="b1e681ab-2ad2-4435-95ec-70cea3d17ed6">
+      <active>true</active>
+      <description>LEFT PANEL - HDG ADJUST</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 2" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="1 (&gt;K:HEADING_BUG_DEC)" presetId="0d7c76e0-5210-4549-b552-204e6fa3e7df" />
+          <onLeftFast type="MSFS2020CustomInputAction" command="(A:AUTOPILOT HEADING LOCK DIR:1, Degrees) 5 - dnor (&gt;K:1:HEADING_BUG_SET)" presetId="939b5d9c-0786-4e3e-8df0-209b334bcd13" />
+          <onRight type="MSFS2020CustomInputAction" command="1 (&gt;K:HEADING_BUG_INC)" presetId="5d9b67d5-56b9-4c3a-b2ef-ff042efd5ad8" />
+          <onRightFast type="MSFS2020CustomInputAction" command="(A:AUTOPILOT HEADING LOCK DIR:1, Degrees) 5 + dnor (&gt;K:1:HEADING_BUG_SET)" presetId="0b6bfb70-c802-4810-b37a-7416430d3bc8" />
+        </encoder>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="8eb0e9eb-0ceb-4a5a-953a-9d93450d6cbb">
+      <active>true</active>
+      <description>LEFT PANEL - GYRO DRIFT SYNC / HDG SYNC</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 2 Push" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="(A:MAGNETIC COMPASS, degrees) (&gt;K:GYRO_DRIFT_SET_EX1)" presetId="a45bc4b7-a198-439e-893a-032e428008d9" />
+          <onHold holdDelay="350" repeatDelay="0" type="MSFS2020CustomInputAction" command="(A:HEADING INDICATOR, degrees) (&gt;K:HEADING_BUG_SET)" presetId="4742dfc2-5646-416f-9d1c-89dc9d1ed131" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="a6444c91-8f7e-4587-a03a-21e1593da134">
+      <active>true</active>
+      <description>LEFT PANEL - OBS 1 or 2 SELECT</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 3 Push" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="VariableInputAction" varType="number" varName="OBS_SELECT" varExpression="1 - $" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="8d16473b-9f89-44bf-891b-98a4db2b51e1">
+      <active>true</active>
+      <description>LEFT PANEL - OBS1 ADJUST</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 3" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:VOR1_OBI_DEC)" presetId="520f3094-04fb-4786-93c9-e725a2e1598e" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:VOR1_OBI_INC)" presetId="5f8975d1-7a9d-4834-af07-946f36319453" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="variable" active="true" ref="OBS_SELECT" operand="=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="2664f7f5-9e4c-42e6-ae6e-91ac69f7207d">
+      <active>true</active>
+      <description>LEFT PANEL - OBS2 ADJUST</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Encoder 3" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:VOR2_OBI_DEC)" presetId="99057249-9a87-41af-b8ac-201018d65430" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:VOR2_OBI_INC)" presetId="42d2d62c-4b78-4fe6-8fc6-cb25272ddd8c" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="variable" active="true" ref="OBS_SELECT" operand="=" value="1" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="d1d6f950-3365-40fa-9df4-a5ca695b516a">
+      <active>true</active>
+      <description>LEFT PANEL - ENGINE START</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Button 5" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="(&gt;K:MAGNETO_START)" presetId="89b50022-a05b-490a-9442-f412b502757e" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="6f5a3727-cbde-4da4-b2b8-5d160f2ae551">
+      <active>true</active>
+      <description>tr</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="ProtoBoard-v2/ SN-143-0D4" name="Button 3" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="# (&gt;A:TRANSPONDER STATE:1, Enum)" presetId="9f327640-f61f-4492-a224-589bdeac983a" />
+        </button>
+        <preconditions />
+        <configrefs>
+          <configref active="True" ref="dba86f29-f45e-45fd-8c9c-d9d4c7028340" placeholder="#" testvalue="1" />
+        </configrefs>
+      </settings>
+    </config>
+  </inputs>
+</MobiflightConnector>
