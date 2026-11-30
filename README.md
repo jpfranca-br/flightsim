@@ -6,6 +6,13 @@ Custom-built flight simulator stack powered by Mobiflight, designed to augment c
 <img src="https://github.com/user-attachments/assets/1b3b4ec2-23fa-42b7-a414-5470120be660" />
 <img src="https://github.com/user-attachments/assets/d884cafe-818c-4bee-b898-5516c0b36a82" />
 
+## TL;DR
+
+- **What it is:** a home-built cockpit stack for Microsoft Flight Simulator 2020 (radios, autopilot, flaps, magnetos/heading/CRS) that mounts on a Saitek yoke. It uses 3D-printed panels, an Arduino Mega and [Mobiflight](https://www.mobiflight.com/).
+- **Print:** the frame and faceplates from [Printables](https://www.printables.com/model/1441278-flight-simulator-stack-for-saitek-yoke).
+- **Buy and wire:** the parts listed in [Hardware & Materials](#hardware--materials), all wired to an Arduino Mega 2560 Pro Mini through the Mobiflight boards. Use a separate 5 V 2 A supply, because USB alone can't power the displays.
+- **Configure:** flash the Mobiflight firmware onto the Mega and map the controls in Mobiflight. This repo's Mobiflight files are `simulador principal.mcc` and `ProtoBoard-v2.mfmc`.
+
 ## Table of Contents
 
 1. [Overview](#overview)
